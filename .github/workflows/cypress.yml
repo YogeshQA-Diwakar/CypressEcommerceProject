@@ -1,13 +1,14 @@
-  name: Cypress Tests
+name: Cypress Tests
 
 on:
   push:
     branches:
-      - master
+      - main
+      - feature/api-testing
 
   pull_request:
     branches:
-      - master
+      - main
 
 jobs:
   cypress-run:
